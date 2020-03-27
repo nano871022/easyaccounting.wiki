@@ -2,8 +2,10 @@ Para poder desplegar la aplicación despues que se tenga el ccompilado, se debe 
 
 La variable de entorno necesaria se llama **path_props** en la cual contendra los diferentes archivos de configuración como lo son data.properties, log.properties, name-sql.properties, connection-jdbc.properties, menu.properties y simple-service.properties, todos estas configuraciones deben encontrarse en donde se indica la variable de entorno.
 
-En linux se crea export path_props=ruta-configuracion-propiedades
-En windows set path_props=ruta-configuracion-propiedads
+En linux se crea **export path_props=ruta-configuracion-propiedades**
+
+En windows **set path_props=ruta-configuracion-propiedads**
+
 Cuando se ejecuta por ambiente solo se llama el jar ejemplo: java -jar easy-accounting.jar
 
 Si se desea pasar por propiedades sería
