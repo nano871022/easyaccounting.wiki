@@ -14,3 +14,4 @@ java -jar easy-accounting.jar -Dpath_properties=ruta-configuracion-propiedades
 Otra variable de entorno usada es **ConsolePrint** con la cual cuando se imprime en el log,siempre se imprimira en consola de la ejecución si no se habilita a **false** en la consula donde se ejecuta nunca muestra nada que se imprima en el log, pero si se pone en **true** se mostrara en el consola, esto es usado para modo de desarrollo.
 
 **Nota:** Siempre se buscara primero por propiedad y despues por ambiente.
+Para el despliegue recordar tener version de java 10 instalada, ya que se presenta errores con posterior y openjdk ya no se suministra el javafx con el JDK
